@@ -1,0 +1,7 @@
+ 
+ public class helo{
+      public Static void main(String[] agrs){
+           System.out.println("hello world")
+      {
+{
+
